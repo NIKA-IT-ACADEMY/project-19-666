@@ -1,0 +1,59 @@
+:root {
+  --main-color: rgb(44, 44, 44);
+  --accent-color: rgb(255, 108, 34);
+}
+
+body {
+  background-color: var(--main-color);
+  color: var(--accent-color);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+header {
+  height: 80px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 6%;
+}
+
+.logo {
+  height: 100%;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+main {
+  flex-grow: 1;
+}
+footer {
+  height: 160px;
+}
